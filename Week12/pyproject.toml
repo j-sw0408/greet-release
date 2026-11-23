@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "greet-docker"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["termcolor>=3.1.0"]
+
+[project.scripts]
+greet-docker = "greet_docker:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
